@@ -1,59 +1,168 @@
 id,name,gender,weight_class,stance,height_in,weight_lbs,reach_in,wins,losses,draws,ko_wins,sub_wins,decision_wins,total_fights,win_pct,win_style,reach_vs_class
-2683,AJ Cunningham,M,Bantamweight,Orthodox,70.0,136.0,71.0,11.0,5.0,0.0,4.0,4.0,3.0,16.0,0.6875,KO,2.0
-2721,Baergeng Jieleyisi,M,Bantamweight,Orthodox,69.0,135.0,70.0,18.0,6.0,0.0,4.0,10.0,4.0,24.0,0.75,Submission,1.0
-280,Brian Kelleher,M,Bantamweight,Switch,66.0,136.0,66.0,24.0,16.0,0.0,8.0,10.0,6.0,40.0,0.6,Submission,-3.0
-1312,Bryan Caraway,M,Bantamweight,Orthodox,68.0,135.0,68.0,21.0,10.0,0.0,2.0,16.0,3.0,31.0,0.6774193548387096,Submission,-1.0
-2670,Charalampos Grigoriou,M,Bantamweight,Orthodox,67.0,136.0,67.5,8.0,5.0,0.0,6.0,0.0,2.0,13.0,0.6153846153846154,KO,-1.5
-2101,Masanori Kanehara,M,Bantamweight,Orthodox,70.0,135.0,67.5,27.0,14.0,5.0,9.0,11.0,7.0,46.0,0.6585365853658537,Submission,-1.5
-2061,Michinori Tanaka,M,Bantamweight,Orthodox,65.0,135.0,67.5,12.0,3.0,0.0,0.0,6.0,6.0,15.0,0.8,Submission,-1.5
-796,Alejandro Flores,M,Featherweight,Orthodox,70.0,145.0,73.0,17.0,3.0,0.0,6.0,2.0,9.0,20.0,0.85,Decision,1.25
-415,Calvin Kattar,M,Featherweight,Orthodox,71.0,146.0,72.0,23.0,9.0,0.0,11.0,2.0,10.0,32.0,0.71875,KO,0.25
-2539,Chepe Mariscal,M,Featherweight,Orthodox,67.0,146.0,69.0,18.0,7.0,0.0,7.0,3.0,8.0,25.0,0.72,Decision,-2.75
-2217,Chris Avila,M,Featherweight,Orthodox,67.0,145.0,72.0,7.0,9.0,0.0,3.0,3.0,1.0,16.0,0.4375,KO,0.25
-1288,Lucas Martins,M,Featherweight,Southpaw,72.0,145.0,72.0,16.0,4.0,0.0,10.0,4.0,2.0,20.0,0.8,KO,0.25
-345,Matt Sayles,M,Featherweight,Orthodox,67.0,155.0,68.5,8.0,4.0,0.0,6.0,1.0,1.0,12.0,0.6666666666666666,KO,-3.25
-1940,Chico Camus,M,Flyweight,Orthodox,66.0,135.0,66.0,17.0,8.0,0.0,4.0,3.0,10.0,25.0,0.68,Decision,-1.0
-599,Tyson Nam,M,Flyweight,Orthodox,67.0,126.0,68.0,21.0,14.0,1.0,13.0,1.0,7.0,36.0,0.6,KO,1.0
-2386,Victor Altamirano,M,Flyweight,Switch,68.0,126.0,70.0,12.0,5.0,0.0,2.0,4.0,6.0,17.0,0.7058823529411765,Decision,3.0
-2367,Chris Barnett,M,Heavyweight,Orthodox,69.0,264.0,75.0,23.0,9.0,0.0,18.0,0.0,5.0,32.0,0.71875,KO,-2.0
-709,Fabricio Werdum,M,Heavyweight,Orthodox,76.0,265.0,77.0,24.0,9.0,1.0,6.0,12.0,6.0,34.0,0.7272727272727273,Submission,0.0
-2132,Konstantin Erokhin,M,Heavyweight,Orthodox,71.0,205.0,73.0,9.0,4.0,0.0,8.0,0.0,1.0,13.0,0.6923076923076923,KO,-4.0
-2226,Mark Godbeer,M,Heavyweight,Orthodox,76.0,240.0,77.5,13.0,4.0,0.0,9.0,2.0,2.0,17.0,0.7647058823529411,KO,0.5
-350,Walt Harris,M,Heavyweight,Southpaw,77.0,264.0,77.0,13.0,10.0,0.0,13.0,0.0,0.0,23.0,0.5652173913043478,KO,0.0
-448,Yorgan De Castro,M,Heavyweight,Orthodox,72.0,261.0,74.0,6.0,3.0,0.0,5.0,0.0,1.0,9.0,0.6666666666666666,KO,-3.0
-2448,Anton Turkalj,M,Light Heavyweight,Orthodox,76.0,205.0,78.0,8.0,4.0,0.0,5.0,2.0,1.0,12.0,0.6666666666666666,KO,2.5
-2174,Daniel Jolly,M,Light Heavyweight,Orthodox,73.0,205.0,75.0,5.0,4.0,0.0,2.0,1.0,2.0,9.0,0.5555555555555556,KO,-0.5
-1310,Francimar Barroso,M,Light Heavyweight,Orthodox,73.0,265.0,75.0,25.0,7.0,1.0,9.0,7.0,9.0,33.0,0.78125,KO,-0.5
-2703,Magomed Gadzhiyasulov,M,Light Heavyweight,Orthodox,74.0,205.0,75.5,9.0,1.0,0.0,5.0,1.0,3.0,10.0,0.9,KO,0.0
-1683,Tom Lawlor,M,Light Heavyweight,Southpaw,72.0,205.0,75.0,10.0,7.0,0.0,4.0,4.0,2.0,17.0,0.5882352941176471,KO,-0.5
-2526,Anshul Jubli,M,Lightweight,Switch,72.0,155.0,69.0,7.0,2.0,0.0,2.0,1.0,4.0,9.0,0.7777777777777778,Decision,-4.0
-2012,Ben Wall,M,Lightweight,Orthodox,70.0,155.0,73.0,8.0,3.0,1.0,0.0,2.0,6.0,12.0,0.7272727272727273,Decision,0.0
-481,Joe Solecki,M,Lightweight,Orthodox,69.0,155.0,70.5,13.0,6.0,0.0,1.0,8.0,4.0,19.0,0.6842105263157895,Submission,-2.5
-2710,Jordan Vucenic,M,Lightweight,Orthodox,70.0,155.0,73.0,13.0,4.0,0.0,2.0,6.0,5.0,17.0,0.7647058823529411,Submission,0.0
-1983,Leandro Silva,M,Lightweight,Orthodox,69.0,155.0,72.0,21.0,7.0,1.0,2.0,10.0,9.0,29.0,0.75,Submission,-1.0
-1381,Pat Healy,M,Lightweight,Orthodox,72.0,145.0,74.0,34.0,23.0,0.0,7.0,15.0,12.0,57.0,0.5964912280701754,Submission,1.0
-2323,Richie Smullen,M,Lightweight,Orthodox,69.0,155.0,68.3,5.0,2.0,1.0,1.0,3.0,1.0,8.0,0.7142857142857143,Submission,-4.700000000000003
+2683,AJ Cunningham,M,Bantamweight,Orthodox,70.0,136.0,71.0,11.0,5.0,0.0,4.0,4.0,3.0,16.0,0.6875,KO,1.0
+1404,Albert Morales,M,Bantamweight,Orthodox,69.0,135.0,72.0,7.0,6.0,1.0,2.0,3.0,2.0,14.0,0.5384615384615384,Submission,2.0
+2669,Angel Pacheco,M,Bantamweight,Orthodox,68.0,135.0,70.0,7.0,4.0,0.0,5.0,2.0,0.0,11.0,0.6363636363636364,KO,0.0
+2721,Baergeng Jieleyisi,M,Bantamweight,Orthodox,69.0,135.0,70.0,18.0,6.0,0.0,4.0,10.0,4.0,24.0,0.75,Submission,0.0
+2296,Bharat Kandare,M,Bantamweight,Orthodox,67.0,145.0,72.0,5.0,3.0,0.0,2.0,3.0,0.0,8.0,0.625,Submission,2.0
+280,Brian Kelleher,M,Bantamweight,Switch,66.0,136.0,66.0,24.0,16.0,0.0,8.0,10.0,6.0,40.0,0.6,Submission,-4.0
+1312,Bryan Caraway,M,Bantamweight,Orthodox,68.0,135.0,68.0,21.0,10.0,0.0,2.0,16.0,3.0,31.0,0.6774193548387096,Submission,-2.0
+2536,CaolÃ¡n Loughran,M,Bantamweight,Orthodox,66.0,136.0,68.0,10.0,2.0,0.0,5.0,2.0,3.0,12.0,0.8333333333333334,KO,-2.0
+2670,Charalampos Grigoriou,M,Bantamweight,Orthodox,67.0,136.0,67.5,8.0,5.0,0.0,6.0,0.0,2.0,13.0,0.6153846153846154,KO,-2.5
+2474,Cristian QuiÃ±onez,M,Bantamweight,Orthodox,68.0,136.0,70.0,19.0,5.0,0.0,10.0,3.0,6.0,24.0,0.7916666666666666,KO,0.0
+2442,Fernie Garcia,M,Bantamweight,Orthodox,67.0,146.0,67.0,10.0,5.0,0.0,1.0,3.0,6.0,15.0,0.6666666666666666,Decision,-3.0
+1292,Filip Pejic,M,Bantamweight,Orthodox,71.0,135.0,70.0,11.0,4.0,2.0,7.0,3.0,1.0,17.0,0.7333333333333333,KO,0.0
+35,Geraldo de Freitas,M,Bantamweight,Orthodox,67.0,136.0,72.0,12.0,6.0,0.0,4.0,5.0,3.0,18.0,0.6666666666666666,Submission,2.0
+1851,Iuri Alcantara,M,Bantamweight,Southpaw,69.0,135.0,71.0,35.0,10.0,0.0,14.0,14.0,7.0,45.0,0.7777777777777778,KO,1.0
+2427,Jose Alday,M,Bantamweight,Orthodox,67.0,135.0,68.0,14.0,6.0,1.0,3.0,4.0,7.0,21.0,0.7,Decision,-2.0
+2577,Luan Lacerda,M,Bantamweight,Orthodox,67.0,136.0,71.5,13.0,4.0,0.0,0.0,11.0,2.0,17.0,0.7647058823529411,Submission,1.5
+2101,Masanori Kanehara,M,Bantamweight,Orthodox,70.0,135.0,67.5,27.0,14.0,5.0,9.0,11.0,7.0,46.0,0.6585365853658537,Submission,-2.5
+2061,Michinori Tanaka,M,Bantamweight,Orthodox,65.0,135.0,67.5,12.0,3.0,0.0,0.0,6.0,6.0,15.0,0.8,Submission,-2.5
+2407,Mo Miller,M,Bantamweight,Orthodox,68.0,135.0,72.0,6.0,0.0,0.0,3.0,1.0,2.0,6.0,1.0,KO,2.0
+556,Nohelin Hernandez,M,Bantamweight,Orthodox,70.0,135.0,71.0,10.0,4.0,0.0,3.0,0.0,7.0,14.0,0.7142857142857143,Decision,1.0
+2712,Quang Le,M,Bantamweight,Orthodox,66.0,136.0,70.0,9.0,2.0,0.0,2.0,4.0,3.0,11.0,0.8181818181818182,Submission,0.0
+816,Ronnie Lawrence,M,Bantamweight,Switch,68.0,135.0,68.5,8.0,2.0,0.0,4.0,0.0,4.0,10.0,0.8,KO,-1.5
+2246,Terrion Ware,M,Bantamweight,Orthodox,68.0,135.0,71.0,17.0,9.0,0.0,6.0,3.0,8.0,26.0,0.6538461538461539,Decision,1.0
+796,Alejandro Flores,M,Featherweight,Orthodox,70.0,145.0,73.0,17.0,3.0,0.0,6.0,2.0,9.0,20.0,0.85,Decision,2.0
+415,Calvin Kattar,M,Featherweight,Orthodox,71.0,146.0,72.0,23.0,9.0,0.0,11.0,2.0,10.0,32.0,0.71875,KO,1.0
+2539,Chepe Mariscal,M,Featherweight,Orthodox,67.0,146.0,69.0,18.0,7.0,0.0,7.0,3.0,8.0,25.0,0.72,Decision,-2.0
+2217,Chris Avila,M,Featherweight,Orthodox,67.0,145.0,72.0,7.0,9.0,0.0,3.0,3.0,1.0,16.0,0.4375,KO,1.0
+901,Douglas Silva de Andrade,M,Featherweight,Orthodox,67.0,146.0,68.5,29.0,7.0,0.0,20.0,2.0,7.0,36.0,0.8055555555555556,KO,-2.5
+646,Dylan Lockard,M,Featherweight,Orthodox,69.0,145.0,72.0,6.0,2.0,0.0,3.0,1.0,2.0,8.0,0.75,KO,1.0
+2816,Harry Hardwick,M,Featherweight,Switch,70.0,145.0,71.0,13.0,5.0,1.0,3.0,4.0,6.0,19.0,0.7222222222222222,Decision,0.0
+98,Kron Gracie,M,Featherweight,Southpaw,69.0,145.0,70.0,5.0,2.0,0.0,0.0,5.0,0.0,7.0,0.7142857142857143,Submission,-1.0
+2430,Lucas Almeida,M,Featherweight,Orthodox,71.0,145.0,71.0,15.0,5.0,0.0,9.0,5.0,1.0,20.0,0.75,KO,0.0
+1288,Lucas Martins,M,Featherweight,Southpaw,72.0,145.0,72.0,16.0,4.0,0.0,10.0,4.0,2.0,20.0,0.8,KO,1.0
+345,Matt Sayles,M,Featherweight,Orthodox,67.0,155.0,68.5,8.0,4.0,0.0,6.0,1.0,1.0,12.0,0.6666666666666666,KO,-2.5
+2037,Noad Lahat,M,Featherweight,Orthodox,68.0,145.0,69.0,13.0,4.0,0.0,2.0,6.0,5.0,17.0,0.7647058823529411,Submission,-2.0
+2271,Peter Petties,M,Featherweight,Southpaw,71.0,145.0,72.0,8.0,6.0,0.0,3.0,0.0,5.0,14.0,0.5714285714285714,Decision,1.0
+1996,Ramiro Hernandez,M,Featherweight,Orthodox,69.0,145.0,69.0,18.0,10.0,0.0,6.0,5.0,7.0,28.0,0.6428571428571429,Decision,-2.0
+37,Ricardo Ramos,M,Featherweight,Orthodox,69.0,146.0,72.0,17.0,8.0,0.0,4.0,7.0,6.0,25.0,0.68,Submission,1.0
+1328,Ben Nguyen,M,Flyweight,Switch,65.0,135.0,65.0,15.0,9.0,0.0,7.0,5.0,3.0,24.0,0.625,KO,-1.5
+2440,Carlos Hernandez,M,Flyweight,Orthodox,68.0,125.0,67.0,10.0,4.0,0.0,0.0,4.0,6.0,14.0,0.7142857142857143,Decision,0.5
+1940,Chico Camus,M,Flyweight,Orthodox,66.0,135.0,66.0,17.0,8.0,0.0,4.0,3.0,10.0,25.0,0.68,Decision,-0.5
+2477,Daniel Lacerda,M,Flyweight,Switch,66.0,127.0,70.0,11.0,6.0,0.0,5.0,6.0,0.0,17.0,0.6470588235294118,Submission,3.5
+1272,John Moraga,M,Flyweight,Orthodox,66.0,125.0,66.0,19.0,7.0,0.0,3.0,8.0,8.0,26.0,0.7307692307692307,Submission,-0.5
+757,Ronaldo RodrÃ­guez,M,Flyweight,Orthodox,66.0,127.0,65.5,17.0,3.0,0.0,7.0,5.0,5.0,20.0,0.85,KO,-1.0
+599,Tyson Nam,M,Flyweight,Orthodox,67.0,126.0,68.0,21.0,14.0,1.0,13.0,1.0,7.0,36.0,0.6,KO,1.5
+2386,Victor Altamirano,M,Flyweight,Switch,68.0,126.0,70.0,12.0,5.0,0.0,2.0,4.0,6.0,17.0,0.7058823529411765,Decision,3.5
+289,Arjan Bhullar,M,Heavyweight,Orthodox,73.0,240.0,75.5,10.0,1.0,0.0,3.0,0.0,7.0,11.0,0.9090909090909091,Decision,0.5
+2367,Chris Barnett,M,Heavyweight,Orthodox,69.0,264.0,75.0,23.0,9.0,0.0,18.0,0.0,5.0,32.0,0.71875,KO,0.0
+338,Dmitrii Smoliakov,M,Heavyweight,Switch,74.0,262.0,74.0,9.0,3.0,0.0,4.0,5.0,0.0,12.0,0.75,Submission,-1.0
+709,Fabricio Werdum,M,Heavyweight,Orthodox,76.0,265.0,77.0,24.0,9.0,1.0,6.0,12.0,6.0,34.0,0.7272727272727273,Submission,2.0
+734,Jake Collier,M,Heavyweight,Orthodox,75.0,256.0,78.5,13.0,10.0,0.0,5.0,4.0,4.0,23.0,0.5652173913043478,KO,3.5
+2119,Josh Copeland,M,Heavyweight,Orthodox,73.0,260.0,75.0,16.0,6.0,1.0,5.0,5.0,6.0,23.0,0.7272727272727273,Decision,0.0
+2132,Konstantin Erokhin,M,Heavyweight,Orthodox,71.0,205.0,73.0,9.0,4.0,0.0,8.0,0.0,1.0,13.0,0.6923076923076923,KO,-2.0
+2190,Luis Henrique,M,Heavyweight,Orthodox,74.0,205.0,74.0,12.0,6.0,0.0,3.0,6.0,3.0,18.0,0.6666666666666666,Submission,-1.0
+259,Marcelo Golm,M,Heavyweight,Orthodox,75.0,249.0,75.5,6.0,3.0,0.0,5.0,1.0,0.0,9.0,0.6666666666666666,KO,0.5
+2226,Mark Godbeer,M,Heavyweight,Orthodox,76.0,240.0,77.5,13.0,4.0,0.0,9.0,2.0,2.0,17.0,0.7647058823529411,KO,2.5
+1584,Mirko Filipovic,M,Heavyweight,Southpaw,74.0,265.0,73.0,38.0,11.0,2.0,29.0,5.0,4.0,51.0,0.7755102040816326,KO,-2.0
+2054,Ruan Potts,M,Heavyweight,Orthodox,74.0,250.0,75.0,8.0,6.0,0.0,4.0,4.0,0.0,14.0,0.5714285714285714,KO,0.0
+574,Todd Duffee,M,Heavyweight,Orthodox,75.0,244.0,78.0,9.0,3.0,0.0,9.0,0.0,0.0,12.0,0.75,KO,3.0
+350,Walt Harris,M,Heavyweight,Southpaw,77.0,264.0,77.0,13.0,10.0,0.0,13.0,0.0,0.0,23.0,0.5652173913043478,KO,2.0
+448,Yorgan De Castro,M,Heavyweight,Orthodox,72.0,261.0,74.0,6.0,3.0,0.0,5.0,0.0,1.0,9.0,0.6666666666666666,KO,-1.0
+406,Aleksandar Rakic,M,Light Heavyweight,Orthodox,76.0,206.0,78.0,14.0,5.0,0.0,9.0,1.0,4.0,19.0,0.7368421052631579,KO,2.75
+2448,Anton Turkalj,M,Light Heavyweight,Orthodox,76.0,205.0,78.0,8.0,4.0,0.0,5.0,2.0,1.0,12.0,0.6666666666666666,KO,2.75
+2174,Daniel Jolly,M,Light Heavyweight,Orthodox,73.0,205.0,75.0,5.0,4.0,0.0,2.0,1.0,2.0,9.0,0.5555555555555556,KO,-0.25
+1310,Francimar Barroso,M,Light Heavyweight,Orthodox,73.0,265.0,75.0,25.0,7.0,1.0,9.0,7.0,9.0,33.0,0.78125,KO,-0.25
+175,Gokhan Saki,M,Light Heavyweight,Orthodox,72.0,205.0,73.0,1.0,2.0,0.0,1.0,0.0,0.0,3.0,0.3333333333333333,KO,-2.25
+2703,Magomed Gadzhiyasulov,M,Light Heavyweight,Orthodox,74.0,205.0,75.5,9.0,1.0,0.0,5.0,1.0,3.0,10.0,0.9,KO,0.25
+736,Mauricio Rua,M,Light Heavyweight,Orthodox,73.0,205.0,76.0,27.0,14.0,1.0,21.0,1.0,5.0,42.0,0.6585365853658537,KO,0.75
+1358,Ryan Bader,M,Light Heavyweight,Orthodox,74.0,230.0,74.0,28.0,6.0,0.0,12.0,3.0,13.0,34.0,0.8235294117647058,Decision,-1.25
+667,Shamil Gamzatov,M,Light Heavyweight,Orthodox,74.0,206.0,76.0,14.0,1.0,0.0,5.0,5.0,4.0,15.0,0.9333333333333333,KO,0.75
+1683,Tom Lawlor,M,Light Heavyweight,Southpaw,72.0,205.0,75.0,10.0,7.0,0.0,4.0,4.0,2.0,17.0,0.5882352941176471,KO,-0.25
+55,Alex Gorgees,M,Lightweight,Switch,74.0,155.0,74.0,6.0,1.0,0.0,3.0,2.0,1.0,7.0,0.8571428571428571,KO,2.0
+696,Alexander Munoz,M,Lightweight,Switch,69.0,156.0,72.0,7.0,2.0,0.0,2.0,1.0,4.0,9.0,0.7777777777777778,Decision,0.0
+1724,Andre Winner,M,Lightweight,Orthodox,71.0,155.0,73.0,22.0,12.0,2.0,4.0,4.0,14.0,36.0,0.6470588235294118,Decision,1.0
+2526,Anshul Jubli,M,Lightweight,Switch,72.0,155.0,69.0,7.0,2.0,0.0,2.0,1.0,4.0,9.0,0.7777777777777778,Decision,-3.0
+2012,Ben Wall,M,Lightweight,Orthodox,70.0,155.0,73.0,8.0,3.0,1.0,0.0,2.0,6.0,12.0,0.7272727272727273,Decision,1.0
+2537,Carl Deaton,M,Lightweight,Orthodox,67.0,155.0,69.0,17.0,7.0,0.0,3.0,9.0,5.0,24.0,0.7083333333333334,Submission,-3.0
+810,Carlton Minus,M,Lightweight,Orthodox,70.0,159.0,75.0,10.0,3.0,0.0,6.0,1.0,3.0,13.0,0.7692307692307693,KO,3.0
+601,Claudio Puelles,M,Lightweight,Southpaw,70.0,156.0,72.0,13.0,4.0,0.0,2.0,7.0,4.0,17.0,0.7647058823529411,Submission,0.0
+1401,Darrell Horcher,M,Lightweight,Southpaw,70.0,155.0,70.0,13.0,4.0,0.0,6.0,1.0,6.0,17.0,0.7647058823529411,KO,-2.0
+2194,Felipe Olivieri,M,Lightweight,Orthodox,69.0,155.0,72.0,15.0,6.0,0.0,10.0,4.0,1.0,21.0,0.7142857142857143,KO,0.0
+859,Guram Kutateladze,M,Lightweight,Orthodox,71.0,155.0,72.0,13.0,5.0,0.0,7.0,1.0,5.0,18.0,0.7222222222222222,KO,0.0
+608,Harvey Park,M,Lightweight,Orthodox,72.0,155.0,70.5,12.0,3.0,0.0,7.0,4.0,1.0,15.0,0.8,KO,-1.5
+93,James Vick,M,Lightweight,Orthodox,75.0,170.0,76.0,13.0,6.0,0.0,3.0,5.0,5.0,19.0,0.6842105263157895,Submission,4.0
+481,Joe Solecki,M,Lightweight,Orthodox,69.0,155.0,70.5,13.0,6.0,0.0,1.0,8.0,4.0,19.0,0.6842105263157895,Submission,-1.5
+235,John Makdessi,M,Lightweight,Orthodox,68.0,155.0,68.0,18.0,9.0,0.0,9.0,0.0,9.0,27.0,0.6666666666666666,KO,-4.0
+2710,Jordan Vucenic,M,Lightweight,Orthodox,70.0,155.0,73.0,13.0,4.0,0.0,2.0,6.0,5.0,17.0,0.7647058823529411,Submission,1.0
+2632,KauÃª Fernandes,M,Lightweight,Orthodox,69.0,155.0,73.0,11.0,2.0,0.0,6.0,2.0,3.0,13.0,0.8461538461538461,KO,1.0
+553,Khabib Nurmagomedov,M,Lightweight,Orthodox,70.0,155.0,70.0,29.0,0.0,0.0,8.0,11.0,10.0,29.0,1.0,Submission,-2.0
+2840,Lance Gibson Jr.,M,Lightweight,Southpaw,69.0,158.0,72.5,9.0,2.0,0.0,4.0,3.0,2.0,11.0,0.8181818181818182,KO,0.5
+1983,Leandro Silva,M,Lightweight,Orthodox,69.0,155.0,72.0,21.0,7.0,1.0,2.0,10.0,9.0,29.0,0.75,Submission,0.0
+233,Marc Diakiese,M,Lightweight,Orthodox,70.0,155.0,73.0,17.0,7.0,0.0,6.0,1.0,10.0,24.0,0.7083333333333334,Decision,1.0
+2144,Marcin Bandel,M,Lightweight,Orthodox,70.0,155.0,70.0,13.0,5.0,1.0,1.0,12.0,0.0,19.0,0.7222222222222222,Submission,-2.0
+305,Michael Johnson,M,Lightweight,Southpaw,70.0,155.0,73.5,25.0,20.0,0.0,10.0,2.0,13.0,45.0,0.5555555555555556,Decision,1.5
+1381,Pat Healy,M,Lightweight,Orthodox,72.0,145.0,74.0,34.0,23.0,0.0,7.0,15.0,12.0,57.0,0.5964912280701754,Submission,2.0
+2323,Richie Smullen,M,Lightweight,Orthodox,69.0,155.0,68.3,5.0,2.0,1.0,1.0,3.0,1.0,8.0,0.7142857142857143,Submission,-3.700000000000003
+206,Rustam Khabilov,M,Lightweight,Orthodox,68.0,155.0,73.0,24.0,4.0,0.0,4.0,5.0,15.0,28.0,0.8571428571428571,Decision,1.0
+1257,Sean Soriano,M,Lightweight,Orthodox,69.0,146.0,70.0,14.0,8.0,0.0,7.0,4.0,3.0,22.0,0.6363636363636364,KO,-2.0
+2646,Shin Haraguchi,M,Lightweight,Switch,66.0,155.0,68.0,7.0,0.0,0.0,5.0,0.0,2.0,7.0,1.0,KO,-4.0
 2361,Adam Yandiev,M,Middleweight,Orthodox,69.0,185.0,74.0,9.0,1.0,0.0,3.0,6.0,0.0,10.0,0.9,Submission,-1.0
+822,Al Matavao,M,Middleweight,Orthodox,68.0,205.0,67.5,8.0,4.0,0.0,5.0,1.0,2.0,12.0,0.6666666666666666,KO,-7.5
 791,Anthony Adams,M,Middleweight,Orthodox,73.0,185.0,77.0,8.0,2.0,0.0,1.0,0.0,7.0,10.0,0.8,Decision,2.0
+483,Antonio Trocoli,M,Middleweight,Orthodox,77.0,186.0,80.0,12.0,6.0,0.0,3.0,5.0,4.0,18.0,0.6666666666666666,Submission,5.0
+2261,Chase Waldon,M,Middleweight,Orthodox,74.0,185.0,75.0,11.0,3.0,0.0,3.0,5.0,3.0,14.0,0.7857142857142857,Submission,0.0
 287,Derek Brunson,M,Middleweight,Southpaw,73.0,186.0,77.0,24.0,9.0,0.0,12.0,4.0,8.0,33.0,0.7272727272727273,KO,2.0
 2691,Dylan Budka,M,Middleweight,Switch,72.0,186.0,75.0,7.0,5.0,0.0,1.0,2.0,4.0,12.0,0.5833333333333334,Decision,0.0
+286,Elias Theodorou,M,Middleweight,Orthodox,73.0,185.0,75.5,17.0,3.0,0.0,5.0,2.0,10.0,20.0,0.85,Decision,0.5
 1751,Gerald Harris,M,Middleweight,Southpaw,71.0,185.0,77.5,25.0,8.0,1.0,11.0,6.0,8.0,34.0,0.7575757575757576,KO,2.5
+1979,Gilbert Smith,M,Middleweight,Southpaw,69.0,170.0,75.0,13.0,6.0,0.0,1.0,8.0,4.0,19.0,0.6842105263157895,Submission,0.0
+1954,Ildemar Alcantara,M,Middleweight,Orthodox,74.0,185.0,78.0,22.0,10.0,0.0,10.0,6.0,6.0,32.0,0.6875,KO,3.0
 776,Joe Pyfer,M,Middleweight,Orthodox,74.0,186.0,75.0,15.0,3.0,0.0,9.0,4.0,2.0,18.0,0.8333333333333334,KO,0.0
+641,Kailan Hill,M,Middleweight,Southpaw,73.0,185.0,77.0,4.0,1.0,0.0,3.0,0.0,1.0,5.0,0.8,KO,2.0
+1537,Kendall Grove,M,Middleweight,Orthodox,78.0,185.0,79.0,23.0,18.0,0.0,8.0,9.0,6.0,41.0,0.5609756097560976,Submission,4.0
+803,Kyron Bowen,M,Middleweight,Orthodox,75.0,180.0,73.0,9.0,5.0,0.0,5.0,4.0,0.0,14.0,0.6428571428571429,KO,-2.0
 863,Mariusz Ksiazkiewicz,M,Middleweight,Southpaw,75.0,185.0,75.0,8.0,1.0,0.0,2.0,5.0,1.0,9.0,0.8888888888888888,Submission,0.0
-1406,Bobby Nash,M,Welterweight,Orthodox,72.0,170.0,74.0,8.0,4.0,0.0,4.0,3.0,1.0,12.0,0.6666666666666666,KO,2.0
-565,Colby Covington,M,Welterweight,Orthodox,71.0,169.0,72.0,17.0,4.0,0.0,3.0,5.0,9.0,21.0,0.8095238095238095,Decision,0.0
-2021,Gasan Umalatov,M,Welterweight,Orthodox,71.0,185.0,71.0,18.0,5.0,3.0,4.0,7.0,7.0,26.0,0.782608695652174,Submission,-1.0
-2147,Jonavin Webb,M,Welterweight,Orthodox,70.0,170.0,71.0,11.0,4.0,0.0,2.0,5.0,4.0,15.0,0.7333333333333333,Submission,-1.0
-164,Jorge Masvidal,M,Welterweight,Orthodox,71.0,170.0,74.0,35.0,17.0,0.0,16.0,2.0,17.0,52.0,0.6730769230769231,Decision,2.0
-165,Leon Edwards,M,Welterweight,Southpaw,74.0,171.0,74.0,22.0,5.0,0.0,7.0,3.0,12.0,27.0,0.8148148148148148,Decision,2.0
-564,Salim Touahri,M,Welterweight,Orthodox,70.0,170.0,72.0,10.0,4.0,0.0,6.0,2.0,2.0,14.0,0.7142857142857143,KO,0.0
-2177,Shinsho Anzai,M,Welterweight,Orthodox,67.0,170.0,70.5,11.0,4.0,0.0,7.0,0.0,4.0,15.0,0.7333333333333333,KO,-1.5
-392,Takashi Sato,M,Welterweight,Southpaw,70.0,170.0,73.0,16.0,7.0,0.0,11.0,2.0,3.0,23.0,0.6956521739130435,KO,1.0
-1958,Yuri Villefort,M,Welterweight,Orthodox,72.0,170.0,73.0,11.0,8.0,0.0,4.0,4.0,3.0,19.0,0.5789473684210527,KO,1.0
-858,Stephanie Egger,W,Women's Bantamweight,Orthodox,66.0,135.0,68.0,8.0,5.0,0.0,3.0,4.0,1.0,13.0,0.6153846153846154,Submission,0.0
-158,Yana Santos,W,Women's Bantamweight,Orthodox,66.0,136.0,68.0,16.0,8.0,0.0,7.0,1.0,8.0,24.0,0.6666666666666666,Decision,0.0
+27,Markus Perez,M,Middleweight,Orthodox,73.0,186.0,73.0,12.0,6.0,0.0,3.0,6.0,3.0,18.0,0.6666666666666666,Submission,-2.0
+2172,Oluwale Bamgbose,M,Middleweight,Switch,71.0,185.0,78.0,6.0,4.0,0.0,6.0,0.0,0.0,10.0,0.6,KO,3.0
+669,Trevor Smith,M,Middleweight,Orthodox,75.0,185.0,75.0,15.0,10.0,0.0,1.0,9.0,5.0,25.0,0.6,Submission,0.0
+2086,Andreas Stahl,M,Welterweight,Orthodox,71.0,170.0,73.0,10.0,4.0,0.0,4.0,1.0,5.0,14.0,0.7142857142857143,Decision,-1.0
+821,Bartosz Fabinski,M,Welterweight,Orthodox,72.0,184.0,75.0,15.0,5.0,0.0,8.0,0.0,7.0,20.0,0.75,KO,1.0
+2467,Blood Diamond,M,Welterweight,Switch,71.0,170.0,76.0,3.0,3.0,0.0,1.0,1.0,1.0,6.0,0.5,KO,2.0
+1406,Bobby Nash,M,Welterweight,Orthodox,72.0,170.0,74.0,8.0,4.0,0.0,4.0,3.0,1.0,12.0,0.6666666666666666,KO,0.0
+2365,Carlston Harris,M,Welterweight,Orthodox,72.0,170.0,76.0,19.0,7.0,0.0,5.0,6.0,8.0,26.0,0.7307692307692307,Decision,2.0
+2313,Chris Curtis,M,Welterweight,Orthodox,70.0,170.0,75.5,32.0,13.0,0.0,17.0,1.0,14.0,45.0,0.7111111111111111,KO,1.5
+565,Colby Covington,M,Welterweight,Orthodox,71.0,169.0,72.0,17.0,4.0,0.0,3.0,5.0,9.0,21.0,0.8095238095238095,Decision,-2.0
+1299,Dominic Waters,M,Welterweight,Orthodox,73.0,170.0,79.0,9.0,6.0,0.0,3.0,2.0,4.0,15.0,0.6,Decision,5.0
+2021,Gasan Umalatov,M,Welterweight,Orthodox,71.0,185.0,71.0,18.0,5.0,3.0,4.0,7.0,7.0,26.0,0.782608695652174,Submission,-3.0
+2147,Jonavin Webb,M,Welterweight,Orthodox,70.0,170.0,71.0,11.0,4.0,0.0,2.0,5.0,4.0,15.0,0.7333333333333333,Submission,-3.0
+164,Jorge Masvidal,M,Welterweight,Orthodox,71.0,170.0,74.0,35.0,17.0,0.0,16.0,2.0,17.0,52.0,0.6730769230769231,Decision,0.0
+2375,Josh Quinlan,M,Welterweight,Orthodox,72.0,169.0,72.0,6.0,4.0,0.0,4.0,2.0,0.0,10.0,0.6,KO,-2.0
+366,Kevin Lee,M,Welterweight,Orthodox,69.0,171.0,77.0,19.0,8.0,0.0,3.0,8.0,8.0,27.0,0.7037037037037037,Submission,3.0
+165,Leon Edwards,M,Welterweight,Southpaw,74.0,171.0,74.0,22.0,5.0,0.0,7.0,3.0,12.0,27.0,0.8148148148148148,Decision,0.0
+1270,Lorenz Larkin,M,Welterweight,Orthodox,71.0,170.0,72.5,22.0,7.0,0.0,11.0,0.0,11.0,29.0,0.7586206896551724,KO,-1.5
+418,Michael Chiesa,M,Welterweight,Southpaw,73.0,171.0,75.5,19.0,7.0,0.0,0.0,12.0,7.0,26.0,0.7307692307692307,Submission,1.5
+564,Salim Touahri,M,Welterweight,Orthodox,70.0,170.0,72.0,10.0,4.0,0.0,6.0,2.0,2.0,14.0,0.7142857142857143,KO,-2.0
+1767,Seth Baczynski,M,Welterweight,Orthodox,75.0,185.0,74.0,20.0,16.0,0.0,8.0,10.0,2.0,36.0,0.5555555555555556,Submission,0.0
+2177,Shinsho Anzai,M,Welterweight,Orthodox,67.0,170.0,70.5,11.0,4.0,0.0,7.0,0.0,4.0,15.0,0.7333333333333333,KO,-3.5
+913,Stefan Sekulic,M,Welterweight,Southpaw,72.0,170.0,75.0,12.0,4.0,0.0,3.0,6.0,3.0,16.0,0.75,Submission,1.0
+392,Takashi Sato,M,Welterweight,Southpaw,70.0,170.0,73.0,16.0,7.0,0.0,11.0,2.0,3.0,23.0,0.6956521739130435,KO,-1.0
+1256,Tarec Saffiedine,M,Welterweight,Switch,70.0,170.0,70.0,16.0,7.0,0.0,1.0,5.0,10.0,23.0,0.6956521739130435,Decision,-4.0
+223,Tim Means,M,Welterweight,Orthodox,74.0,171.0,75.0,33.0,17.0,1.0,20.0,5.0,8.0,51.0,0.66,KO,1.0
+1958,Yuri Villefort,M,Welterweight,Orthodox,72.0,170.0,73.0,11.0,8.0,0.0,4.0,4.0,3.0,19.0,0.5789473684210527,KO,-1.0
+355,Irene Aldana,W,Women's Bantamweight,Orthodox,69.0,136.0,68.5,15.0,8.0,0.0,8.0,3.0,4.0,23.0,0.6521739130434783,KO,1.0
+2558,Irina Alekseeva,W,Women's Bantamweight,Orthodox,68.0,135.0,67.0,5.0,3.0,0.0,1.0,2.0,2.0,8.0,0.625,Submission,-0.5
+2197,Kelly Faszholz,W,Women's Bantamweight,Orthodox,68.0,135.0,67.0,4.0,2.0,0.0,0.0,3.0,1.0,6.0,0.6666666666666666,Submission,-0.5
+623,Sarah Alpar,W,Women's Bantamweight,Southpaw,64.0,125.0,63.0,9.0,6.0,0.0,2.0,2.0,5.0,15.0,0.6,Decision,-4.5
+369,Sijara Eubanks,W,Women's Bantamweight,Orthodox,64.0,127.0,67.0,8.0,7.0,0.0,3.0,0.0,5.0,15.0,0.5333333333333333,Decision,-0.5
+858,Stephanie Egger,W,Women's Bantamweight,Orthodox,66.0,135.0,68.0,8.0,5.0,0.0,3.0,4.0,1.0,13.0,0.6153846153846154,Submission,0.5
+2515,Tamires Vidal,W,Women's Bantamweight,Orthodox,66.0,135.0,68.0,7.0,4.0,0.0,1.0,2.0,4.0,11.0,0.6363636363636364,Decision,0.5
+158,Yana Santos,W,Women's Bantamweight,Orthodox,66.0,136.0,68.0,16.0,8.0,0.0,7.0,1.0,8.0,24.0,0.6666666666666666,Decision,0.5
 781,Julija Stoliarenko,W,Women's Featherweight,Orthodox,67.0,126.0,66.0,11.0,9.0,2.0,0.0,10.0,1.0,22.0,0.55,Submission,0.0
-187,Maycee Barber,W,Women's Flyweight,Switch,65.0,125.0,65.0,15.0,2.0,0.0,6.0,2.0,7.0,17.0,0.8823529411764706,Decision,0.0
-783,Hilarie Rose,W,Women's Strawweight,Orthodox,63.0,115.0,63.0,4.0,2.0,0.0,1.0,2.0,1.0,6.0,0.6666666666666666,Submission,-1.0
-2625,Marnic Mann,W,Women's Strawweight,Southpaw,60.0,115.0,64.0,6.0,3.0,0.0,3.0,1.0,2.0,9.0,0.6666666666666666,KO,0.0
-2607,Viktoriia Dudakova,W,Women's Strawweight,Orthodox,65.0,116.0,67.0,8.0,2.0,0.0,2.0,4.0,2.0,10.0,0.8,Submission,3.0
+5,Ariane da Silva,W,Women's Flyweight,Orthodox,66.0,125.0,67.0,17.0,10.0,0.0,6.0,4.0,7.0,27.0,0.6296296296296297,Decision,0.0
+2468,Brogan Walker,W,Women's Flyweight,Switch,64.0,125.0,67.0,8.0,4.0,0.0,0.0,1.0,7.0,12.0,0.6666666666666666,Decision,0.0
+2304,DeAnna Bennett,W,Women's Flyweight,Orthodox,64.0,125.0,68.0,12.0,7.0,1.0,2.0,3.0,7.0,20.0,0.631578947368421,Decision,1.0
+187,Maycee Barber,W,Women's Flyweight,Switch,65.0,125.0,65.0,15.0,2.0,0.0,6.0,2.0,7.0,17.0,0.8823529411764706,Decision,-2.0
+62,Nadia Kassem,W,Women's Flyweight,Southpaw,65.0,125.0,66.0,5.0,2.0,0.0,4.0,0.0,1.0,7.0,0.7142857142857143,KO,-1.0
+2517,Tereza Bleda,W,Women's Flyweight,Orthodox,69.0,125.0,71.0,7.0,1.0,0.0,2.0,2.0,3.0,8.0,0.875,Decision,4.0
+884,Victoria Leonardo,W,Women's Flyweight,Orthodox,65.0,125.0,64.0,10.0,7.0,0.0,1.0,5.0,4.0,17.0,0.5882352941176471,Submission,-3.0
+2216,Danielle Taylor,W,Women's Strawweight,Orthodox,60.0,115.0,60.0,11.0,5.0,0.0,3.0,1.0,7.0,16.0,0.6875,Decision,-3.0
+2373,Elise Reed,W,Women's Strawweight,Orthodox,63.0,115.0,63.0,8.0,5.0,0.0,2.0,0.0,6.0,13.0,0.6153846153846154,Decision,0.0
+783,Hilarie Rose,W,Women's Strawweight,Orthodox,63.0,115.0,63.0,4.0,2.0,0.0,1.0,2.0,1.0,6.0,0.6666666666666666,Submission,0.0
+359,Jessica Andrade,W,Women's Strawweight,Orthodox,61.0,126.0,62.0,26.0,14.0,0.0,10.0,8.0,8.0,40.0,0.65,KO,-1.0
+2118,Kailin Curran,W,Women's Strawweight,Orthodox,63.0,115.0,65.0,6.0,7.0,0.0,0.0,1.0,5.0,13.0,0.46153846153846156,Decision,2.0
+51,Livinha Souza,W,Women's Strawweight,Orthodox,63.0,115.0,63.0,14.0,4.0,0.0,2.0,8.0,4.0,18.0,0.7777777777777778,Submission,0.0
+2625,Marnic Mann,W,Women's Strawweight,Southpaw,60.0,115.0,64.0,6.0,3.0,0.0,3.0,1.0,2.0,9.0,0.6666666666666666,KO,1.0
+634,Micol DiSegni,W,Women's Strawweight,Orthodox,63.0,115.0,60.5,7.0,3.0,0.0,2.0,2.0,3.0,10.0,0.7,Decision,-2.5
+2607,Viktoriia Dudakova,W,Women's Strawweight,Orthodox,65.0,116.0,67.0,8.0,2.0,0.0,2.0,4.0,2.0,10.0,0.8,Submission,4.0
